@@ -1,23 +1,33 @@
+# 📘 JavaScript Training
 
-## 🔖 Sobre
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-Introdução do basico ao avançado JavaScript
+Exercícios de estudo de **JavaScript**, do básico ao avançado, organizados por assunto.
 
+## 📂 Conteúdo
 
-## 🚀 Tecnologias utilizadas
+| Pasta | Assunto |
+| --- | --- |
+| `Foundations/Variable` | `var` x `let`, escopo e loops |
+| `Foundations/hoisting` | Hoisting |
+| `Foundations/Strings` | Strings e template strings |
+| `Foundations/Number` e `Foundations/Math` | Números e o objeto `Math` |
+| `Foundations/Booleanos` | Booleanos e comparações |
+| `Foundations/nullUndefined` | `null` x `undefined` |
+| `Foundations/Array` | Arrays |
+| `Foundations/objeto` | Objetos |
+| `Foundations/function` | Funções |
 
-O projeto foi desenvolvido utilizando as seguintes tecnologias
+## ▶️ Como executar
 
-- [JavaScript](https://www.javascript.com/)
-- [Node](https://nodejs.org//)
-
-## 🗂 Como baixar e iniciar o projeto
+Com o [Node.js](https://nodejs.org/) instalado:
 
 ```bash
-
-    # Clonar o repositório
-    $ git clone https://github.com/miliotte/ecoleta
-
+git clone https://github.com/Miliotte/javascript_training.git
+cd javascript_training
+node Foundations/Strings/templateString.js
 ```
 
-Desenvolvido por: [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte-cruz-a430a0166/)
+---
+
+Feito com :black_heart: por [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte/)
